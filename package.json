@@ -1,0 +1,20 @@
+{
+  "name": "react-practice",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Mohsinabbasgithub/React-Project-based-learning#readme",
+  "bugs": {
+    "url": "https://github.com/Mohsinabbasgithub/React-Project-based-learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mohsinabbasgithub/React-Project-based-learning.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "App.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
