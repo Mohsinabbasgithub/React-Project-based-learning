@@ -1,0 +1,10 @@
+.body {
+  padding-top: 20px;
+}
+
+.res-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  padding: 0 24px 40px;
+}

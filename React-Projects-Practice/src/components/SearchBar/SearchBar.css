@@ -1,0 +1,20 @@
+.search {
+  padding: 18px 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.search input {
+  width: 280px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: box-shadow 0.25s ease, border 0.25s ease;
+}
+
+.search input:focus {
+  border-color: #ff5200;
+  box-shadow: 0 0 6px rgba(255, 82, 0, 0.3);
+}
