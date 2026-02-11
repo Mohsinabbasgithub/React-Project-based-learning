@@ -1,20 +1,32 @@
+/* Search container */
 .search {
-  padding: 18px 24px;
   display: flex;
-  justify-content: center;
+  justify-content: center;   /* center horizontally */
+  margin: 25px 0;            /* spacing top/bottom */
 }
 
+/* Search input styling */
 .search input {
-  width: 280px;
-  padding: 10px 14px;
-  border-radius: 8px;
-  border: 1px solid #ccc;
+  width: 320px;
+  padding: 10px 16px;
   font-size: 16px;
+
+  border: 1px solid #ccc;
+  border-radius: 25px;
+
   outline: none;
-  transition: box-shadow 0.25s ease, border 0.25s ease;
+  transition: all 0.3s ease;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
 }
 
+/* Hover effect */
+.search input:hover {
+  border-color: #ff7a00;
+}
+
+/* Focus effect (jab click karo) */
 .search input:focus {
-  border-color: #ff5200;
-  box-shadow: 0 0 6px rgba(255, 82, 0, 0.3);
+  border-color: #ff7a00;
+  box-shadow: 0 4px 12px rgba(255,122,0,0.3);
 }
