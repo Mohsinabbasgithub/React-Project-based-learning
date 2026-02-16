@@ -1,4 +1,3 @@
-import React from "react";
 import "./RestaurantCard.css";
 
 const RestaurantCard = ({ resData }) => {

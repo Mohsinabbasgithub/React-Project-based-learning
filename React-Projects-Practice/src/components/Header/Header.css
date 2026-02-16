@@ -1,7 +1,6 @@
 .header {
   display: flex;
   align-items: center;
-  
   position: relative;
   padding: 10px 24px;
   border-bottom: 1px solid #e5e5e5;
@@ -10,9 +9,8 @@
 }
 
 .logo {
-   height: 60px; /* adjust size */
-  width: auto
-  
+  height: 60px; /* adjust size */
+  width: auto;
 }
 
 .nav-items {
@@ -36,10 +34,20 @@
   transition: background 0.25s ease;
 }
 
-.nav-items li:hover {
-  background: #f2f2f2;
+/* 🔹 Target the <Link> inside li for black text and no underline */
+.nav-items li a {
+  color: black;
+  text-decoration: none;
 }
-.login-btn{
+
+/* Optional: keep hover background but no underline on hover */
+.nav-items li a:hover {
+  text-decoration: none;
+  color: black;
+}
+
+/* Login button already has its own class, so it remains unchanged */
+.login-btn {
   padding: 8px 16px;
   background: #ff7a00;
   color: #fff;
@@ -48,5 +56,8 @@
   cursor: pointer;
   font-size: 14px;
   transition: background 0.3s ease;
+}
 
+.nav-items li:hover {
+  background: #f2f2f2;
 }
