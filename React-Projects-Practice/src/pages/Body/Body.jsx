@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom"; // ✅ needed for navigation
+import  { useState, useEffect } from "react";
+import { Link } from "react-router-dom"; 
 import RestaurantCard from "../../components/RestaurantCard/RestaurantCard";
 import SearchBar from "../../components/SearchBar/SearchBar";
 import Shimmer from "../../components/Shimmer/Shimmer";
@@ -13,7 +13,7 @@ const Body = () => {
   const fetchData = async () => {
     try {
       const data = await fetch(
-        "https://www.swiggy.com/mapi/restaurants/list/v5?lat=28.7040592&lng=77.10249019999999&collection=83637&tags=layout_CCS_Burger&sortBy=&filters=&type=rcv2&offset=0&carousel=true&third_party_vendor=1"
+        "https://www.swiggy.com/dapi/restaurants/list/v5?lat=28.7040592&lng=77.10249019999999&collection=80396&tags=&sortBy=&filters=&type=rcv2&offset=0&page_type=null"
       );
       const json = await data.json();
       console.log("Fetched restaurants:", json?.data?.cards);
@@ -45,6 +45,7 @@ const Body = () => {
   if (!restaurantsList.length || !typeFilteredRestaurants.length) {
     return <Shimmer />;
   }
+
 
   return (
     <div className="body">

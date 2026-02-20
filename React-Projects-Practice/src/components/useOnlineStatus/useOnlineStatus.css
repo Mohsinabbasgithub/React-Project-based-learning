@@ -1,0 +1,20 @@
+.status {
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.status.online {
+  background-color: #e6f9ec;
+  color: #1b8a3c;
+}
+
+.status.offline {
+  background-color: #fdeaea;
+  color: #c0392b;
+}

@@ -1,9 +1,11 @@
+/* CENTER PAGE — create side white space */
 .menu-page {
-  width: 90%;
+  max-width: 750px;      /* important change */
   margin: auto;
   padding: 20px 0;
 }
 
+/* CATEGORY */
 .menu-category {
   margin-bottom: 40px;
 }
@@ -13,14 +15,16 @@
   margin-bottom: 20px;
 }
 
+/* MENU ITEM ROW */
 .menu-item {
   display: flex;
   justify-content: space-between;
   border-bottom: 1px solid #e0e0e0;
-  padding: 15px 0;
-  align-items: center;
+  padding: 25px 0;
+  align-items: flex-start;      /* better alignment */
 }
 
+/* LEFT SIDE */
 .menu-item-left {
   flex: 1;
   padding-right: 20px;
@@ -52,28 +56,38 @@
   font-size: 0.9rem;
 }
 
+/* RIGHT SIDE IMAGE */
 .menu-item-right {
+  position: relative;   /* needed for overlay button */
   text-align: center;
 }
 
 .menu-item-right img {
-  width: 120px;
-  height: 90px;
+  width: 118px;
+  height: 96px;
   object-fit: cover;
-  border-radius: 8px;
-  margin-bottom: 8px;
+  border-radius: 12px;
 }
 
+/* ADD BUTTON — overlay style */
 .add-btn {
-  background-color: #5cb85c;
-  color: white;
-  border: none;
-  padding: 5px 12px;
-  border-radius: 4px;
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  background: white;
+  color: #1ba672;
+  border: 1px solid #ddd;
+  padding: 6px 18px;
+  border-radius: 8px;
   cursor: pointer;
   font-weight: bold;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
 }
 
+/* Hover */
 .add-btn:hover {
-  background-color: #4cae4c;
+  background-color: #f7f7f7;
 }

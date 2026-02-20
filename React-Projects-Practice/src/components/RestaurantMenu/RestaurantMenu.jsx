@@ -44,7 +44,7 @@ const RestaurantMenu = () => {
                     <span className="bestseller">★ Bestseller</span>
                   )}
                 </div>
-                <div className="item-price">₹{item?.card?.info?.price / 100}</div>
+                <div className="item-price">PKR{item?.card?.info?.price / 100}</div>
                 <div className="item-rating">
                   ⭐ {item?.card?.info?.avgRating} ({item?.card?.info?.totalRatings})
                 </div>
