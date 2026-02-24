@@ -3,8 +3,13 @@ import logo from "../../assets/logo.png";
 import "./Header.css";
 import { Link } from "react-router-dom";
 import useOnline from "../useOnlineStatus/useOnlineStatus";
-const Header = () => {
+import UserContext from "../UserContext";
+import { useSelector } from "react-redux";
 
+const Header = () => {
+  const cartItems = useSelector(state => state.cart.items);
+
+  const {user} = React.useContext(UserContext);
   const [btnName, setBtnName] = useState("Login");
   const onlineStatus = useOnline();
 
@@ -19,21 +24,20 @@ const Header = () => {
           <li><Link to="/">Home</Link></li>
           <li><Link to="/aboutus">About Us</Link></li>
           <li><Link to="/contactus">Contact Us</Link></li>
-          <li><Link to="/contactus">Cart</Link></li>
+          <li><Link to="/cart">Cart({cartItems.length})</Link></li>
           <li><Link to="/grocery">Grocery</Link></li>
-
-          <button
+          <li><button
             className="login-btn"
             onClick={() =>
-              setBtnName(btnName === "Login" ? "Logout" : "Login")
-            }
->
+              setBtnName(btnName === "Login" ? "Logout" : "Login")} >
             {btnName}
-          </button>
+          </button></li>
           <li className="status">Online Status:{onlineStatus ? "🟢":"🔴"}</li>
-
         </ul>
+        
       </div>
+      <h2 className="name">Welcome, {user.name}</h2>
+
     </div>
   );
 };
